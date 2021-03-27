@@ -1,0 +1,1 @@
+http://www.jiorockers.vin/files/Telugu%20Movies/Telugu%202021%20Movies/Jathi%20Ratnalu%20(2021)%20Telugu%20HQ%20PreDVD/Jathi%20Ratnalu%20Telugu%20HQ%20PreDVD%20Single%20Part/Jathi%20Ratnalu%20(2021)%20Telugu%20HQ%20PreDVD%20Single%20Part.mp4
