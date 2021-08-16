@@ -20,3 +20,7 @@ Questions :
 7. Can it be integrated with Wordpress
 8. What security mechanisms are set up in backend and front end
 9. REQUEST TO SEND A SAMPLE CODE BASE.
+
+
+
+
