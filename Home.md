@@ -22,5 +22,26 @@ Questions :
 9. REQUEST TO SEND A SAMPLE CODE BASE.
 
 
+Customization Request
 
+Phone Ordering Flow
+Can we add same Take away order button beside tables button, since we get more phone orders due to covid
+User click on take away order button, can we have the button name or icon as T/P (Take away/Phone Order)
+Add new customer next to three dots so that user can add a new customer with below details
+Name, Phone, email, Google Auto Complete address for shipping, a new section called shipping so that we can deliver to that address(or we can add shipping info during checkout).
+Once user data is saved/created we can add the items to order and send it to the kitchen
+Once kitchen has processed the orders sends back, during checkout we need to print a label for the delivery guy which has information for shipping/delivering the food and qrcode on shipping label or reciept if customer wants to pay online using qrcode on the bill reciept 
+During checkout the shipping information should have different shipping methods with store pickup/flat rate for delivery, etc.,
+In same shipping information we need to calculate the distance of the current store address to the shipping information customer has provided(because we only deliver up to 10 miles, if under 3miles its free shipping, if more the 3 miles we do flat rate.
+Since we have google api intergrated we need a section which shows following details
+Distance of the destination from the store in miles, if its more than 10 miles we decline the order
+google maps which highlights the route or url for google maps
+Once saved we should be able to print the information on print template for the delivery driver
+Can you provide a sample print template with all the tags so that i can customize it accordingly
+
+let me know if you have any questions, i have written down the flow you can let me know the pricing and what can be achieved.
+
+Its a pleasure working with you.
+
+Thanks.
 
