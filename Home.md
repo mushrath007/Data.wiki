@@ -45,3 +45,17 @@ Thanks.
 
 
 
+Kitchen / Resturant Ponit of Sale(POS)
+
+Cash Register #1 
+https://pizza.justasolutionaway.com/wp-content/plugins/woocommerce-openpos/pos/dashboard
+User Details 
+username :hussaini.syed15/hussaini.syed15@gmail.com
+Pwd: Testuser@1234
+KDS(kitchen Display System)
+https://pizza.justasolutionaway.com/wp-content/plugins/woocommerce-openpos/kitchen/?type=all&display=items&id=0
+Billing Screen for Cash Regiser #1
+https://pizza.justasolutionaway.com/wp-content/plugins/woocommerce-openpos/bill/index.php?id=5652 
+
+Let me know if anything else is needed
+
