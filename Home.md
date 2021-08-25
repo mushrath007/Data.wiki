@@ -59,3 +59,16 @@ https://pizza.justasolutionaway.com/wp-content/plugins/woocommerce-openpos/bill/
 
 Let me know if anything else is needed
 
+=======================
+Fashion Ponit of Sale(POS)
+
+Cash Register #1 
+https://ajwa.justasolutionaway.com/wp-content/plugins/woocommerce-openpos/pos/dashboard
+User Details 
+username :hussaini.syed15/hussaini.syed15@gmail.com
+Pwd: Testuser@1234
+Billing Screen for Cash Regiser #1
+https://ajwa.justasolutionaway.com/wp-content/plugins/woocommerce-openpos/bill/index.php?id=2230
+
+Let me know if anything else is needed
+
