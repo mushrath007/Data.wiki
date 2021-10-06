@@ -13,6 +13,8 @@ http://www.jiorockerss.vin/files/Telugu%20Movies/Telugu%202019%20Movies/Maharshi
 4. How do you maintain your data of customer
 5. How easy is it to migrate data from the system
 6. What security are you using to protect the system
+
+http://www.jiorockers.run/files/Telugu%20Movies/Telugu%20(2018)%20Movies/KGF%20-%20Chapter%201%20(2018)%20Telugu%20Original%20HDRip/KGF%20-%20Chapter%201%20Telugu%20Original%20HDRip%20Single%20Part/KGF%20-%20Chapter%201%20(2018)%20Telugu%20Original%20HDRip%20Single%20Part.mp4
 7. Can it be integrated with Wordpress
 8. What security mechanisms are set up in backend and front end
 9. REQUEST TO SEND A SAMPLE CODE BASE.
