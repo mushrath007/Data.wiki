@@ -7,6 +7,8 @@ https://www.mysedgwick.com/Voe/Login?ReturnUrl=%2F%3Fclientid%3DP7bNAe2X5NVMhkHU
 
 
 http://www.jiorockerss.vin/files/Telugu%20Movies/Telugu%202019%20Movies/Maharshi%20(2019)%20Telugu%20Proper%20HDRip/Maharshi%20Telugu%20Proper%20HDRip%20Single%20Part/Maharshi%20(2019)%20Telugu%20Proper%20HDRip%20Single%20Part.mp4
+
+http://www.jiorockers.run/files/Telugu%20Movies/Telugu%202019%20Movies/Falaknuma%20Das%20(2019)%20Telugu%20HDRip/Falaknuma%20Das%20Telugu%20HDRip%20Single%20Part/Falaknuma%20Das%20(2019)%20Telugu%20HDRip%20Single%20Part.mp4
 1. Wanted to go over the code how flexible is it 
 2. How is the packaging and deployment process can u give a brief idea how is it deployed
 3. We need to deploy the changes in dev QA PreProd and production
