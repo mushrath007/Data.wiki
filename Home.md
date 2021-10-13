@@ -76,3 +76,17 @@ https://ajwa.justasolutionaway.com/wp-content/plugins/woocommerce-openpos/bill/i
 
 Let me know if anything else is needed
 
+
+
+Mohammed Nusrat is inviting you to a scheduled Zoom meeting.
+
+Topic: Mohammed Nusrat's Zoom Meeting
+Time: Oct 13, 2021 09:30 PM Eastern Time (US and Canada)
+
+Join Zoom Meeting
+https://us04web.zoom.us/j/76705020309?pwd=ckVYOU0vR0lWNXIxM1duS0xDalVPZz09
+
+Meeting ID: 767 0502 0309
+Passcode: cricketdem
+
+
