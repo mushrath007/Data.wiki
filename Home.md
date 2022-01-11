@@ -1,3 +1,13 @@
+Join Zoom Meeting
+https://us04web.zoom.us/j/78515980304?pwd=plkUUz_u3vpz3TTkbzFZj_Zx_rzbEv.1
+
+Meeting ID: 785 1598 0304
+Passcode: ByNv9s
+
+
+
+
+
 https://us04web.zoom.us/j/77563528779?pwd=eEFMQndlNHBZUGdpYTFNek1CTURlUT09
 
 http://www.jiorockers.vin/files/Telugu%20Movies/Telugu%202021%20Movies/Jathi%20Ratnalu%20(2021)%20Telugu%20HQ%20PreDVD/Jathi%20Ratnalu%20Telugu%20HQ%20PreDVD%20Single%20Part/Jathi%20Ratnalu%20(2021)%20Telugu%20HQ%20PreDVD%20Single%20Part.mp4
