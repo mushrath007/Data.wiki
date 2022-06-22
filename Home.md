@@ -1,3 +1,29 @@
+function checkTypo(value1, value2) {
+
+    const currentChanges = [];
+
+    const updatedChanges = [];
+
+    value1.split('').forEach((char, index) => {
+
+      if (value2[index] !== char) {
+
+        currentChanges.push(char);
+
+        updatedChanges.push(value2[index]);
+
+      }
+
+    });
+
+    console.error(currentChanges);
+
+    console.error(updatedChanges);
+
+    return (currentChanges.length === 1 || (currentChanges.length === 2 && currentChanges.reverse().join('') === updatedChanges.join('')));
+
+  }
+
 Join Zoom Meeting
 https://us04web.zoom.us/j/78515980304?pwd=plkUUz_u3vpz3TTkbzFZj_Zx_rzbEv.1
 
