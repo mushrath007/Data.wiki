@@ -1,4 +1,4 @@
-function checkTypo(A, B) {
+ function checkTypo(A, B) {
          if(!A || !B || A.length != B.length){
             //return 'more words';
             return true
