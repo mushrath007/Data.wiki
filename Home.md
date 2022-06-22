@@ -1,3 +1,28 @@
+function checkTypo(A, B) {
+         if(!A || !B || A.length != B.length){
+            //return 'more words';
+            return true
+         }
+
+         var chars = A.split('');
+         for(var i = 0; i < chars.length-1; i++){
+              for(var j = i+1; j < chars.length; j++){
+                   var current = [].concat(chars);
+                   var temp = current[i];
+                   current[i] = current[j];
+                   current[j] = temp;
+                   var str = current.join("");
+                   if(str == B){
+                        return true;
+                   }
+               }
+          }
+          return false;
+          if(JSON.stringify(A.split('')) == JSON.stringify(B.split(''))){
+              return false; // Equal strings
+           }
+     }
+
 function checkTypo(value1, value2) {
 
     const currentChanges = [];
