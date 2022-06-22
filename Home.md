@@ -1,4 +1,55 @@
- function checkTypo(A, B) {
+function canBeEqual(x,y)
+    {
+        var a = x.split("");
+        var b = y.split("");
+        var n = a.length;
+        let A = [];
+        let B = [];
+
+        // Take only the characters which are
+        // different in both the strings
+        // for every pair of indices
+        for (let i = 0; i < n; i++)
+        {
+
+            // If the current characters differ
+            if (a[i] != b[i])
+            {
+                A.push(a[i]);
+                B.push(b[i]);
+            }
+        }
+        console.log(A);
+        console.log(B);
+
+        // The strings were already equal
+        if (A.length == B.length &&
+            B.length == 0)
+            return true;
+
+        // If the lengths of the
+        // strings are two
+        if (A.length == B.length &&
+            B.length == 2)
+        {
+
+            // If swapping these characters
+            // can make the strings equal
+            for (let j = 0; j < n; j++){
+                if (A[j] == A[j+1] &&
+                    B[j] == B[j+1])
+                    return true;
+            }
+        }
+        return false;
+    }
+
+    canBeEqual('Nitesh','hitesN'); 
+
+
+
+
+function checkTypo(A, B) {
          if(!A || !B || A.length != B.length){
             //return 'more words';
             return true
