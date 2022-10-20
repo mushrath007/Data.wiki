@@ -1,8 +1,8 @@
-Join Zoom Meeting
+[Join Zoom Meeting
 https://us04web.zoom.us/j/71617768283?pwd=xd6s1ZLtTw7tVEERnaBSaftJqkj54L.1
 
 Meeting ID: 716 1776 8283
-Passcode: LCwF4e
+Passcode: LCwF4e](https://us04web.zoom.us/j/76504642986?pwd=DFZSk3pQAqtVEx0kwH2zeKSZBTOLiz.1)
 
 
 
